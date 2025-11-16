@@ -1,0 +1,8 @@
+qiskit==0.45
+qiskit-aer
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+scipy
